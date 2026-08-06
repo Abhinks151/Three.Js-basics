@@ -32,7 +32,7 @@ A simple Three.js project built with React that renders a wireframe cube and all
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/your-repository.git
+git clone https://github.com/Abhinks151/Three.Js-basics
 ```
 
 ### 2. Navigate to the project directory
