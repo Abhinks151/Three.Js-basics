@@ -33,10 +33,16 @@ function App() {
 
     // Cube
     const geometry = new THREE.BoxGeometry();
-    const material = new THREE.MeshBasicMaterial({
-      color: "orange",
-    });
-    const cube = new THREE.Mesh(geometry, material);
+    const materials = [
+      new THREE.MeshBasicMaterial({ color: "red" }), // Right
+      new THREE.MeshBasicMaterial({ color: "orange" }), // Left
+      new THREE.MeshBasicMaterial({ color: "white" }), // Top
+      new THREE.MeshBasicMaterial({ color: "yellow" }), // Bottom
+      new THREE.MeshBasicMaterial({ color: "blue" }), // Front
+      new THREE.MeshBasicMaterial({ color: "green" }), // Back
+    ];
+
+    const cube = new THREE.Mesh(geometry, materials);
 
     //Edges
     const edges = new THREE.EdgesGeometry(geometry);
